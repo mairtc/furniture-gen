@@ -1,0 +1,7 @@
+pyproject.toml
+src/fg_api/main.py
+src/fg_api.egg-info/PKG-INFO
+src/fg_api.egg-info/SOURCES.txt
+src/fg_api.egg-info/dependency_links.txt
+src/fg_api.egg-info/requires.txt
+src/fg_api.egg-info/top_level.txt
