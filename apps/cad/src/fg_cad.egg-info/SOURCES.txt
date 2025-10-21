@@ -1,0 +1,7 @@
+pyproject.toml
+src/fg_cad/cli.py
+src/fg_cad.egg-info/PKG-INFO
+src/fg_cad.egg-info/SOURCES.txt
+src/fg_cad.egg-info/dependency_links.txt
+src/fg_cad.egg-info/requires.txt
+src/fg_cad.egg-info/top_level.txt
