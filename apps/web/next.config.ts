@@ -1,10 +1,15 @@
-import type { NextConfig } from "next";
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // Minimal config compatible with Next 15 + Turbopack
+  reactStrictMode: true,
 
-const nextConfig: NextConfig = {
-  webpack: (config) => {
-    config.resolve.alias["@"] = "./src";
-    return config;
-  },
+  // Optional: example of adding a basePath or env vars
+  // basePath: "",
+  // env: {
+  //   NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL,
+  // },
+
+  // No swcMinify, no webpack() function!
 };
 
-export default nextConfig;
+module.exports = nextConfig;
